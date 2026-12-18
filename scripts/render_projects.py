@@ -1,118 +1,101 @@
 #!/usr/bin/env python3
-"""Render project cards from data/projects.json into HTML fragments.
+"""Render project rows from data/projects.json into HTML fragments.
 
-Each project has:
-  - status:   planning | building | shipped | dormant   (renders as a coloured pill)
-  - signal:   short free-form string (perf number / award / library tag)
-  - category: systems | ml | hackathon | web            (used for /work filter)
+Fields per project:
+  title, kicker, year, summary (home), description (work page),
+  highlights (list, work page), tags (list), image, links ([{label, url}]),
+  url (fallback link), category (robotics | ml), featured (bool).
 
-The card shows status pill on the left, signal badge on the right.
+  --home-out  featured projects, compact rows (summary only)
+  --work-out  every project, grouped by category, with highlights
 """
 import argparse
 import html
 import json
-from collections import Counter
 from pathlib import Path
 
-
-CATEGORY_LABELS = {
-    "robotics": "Robotics",
-    "ml": "ML",
-}
-
-STATUS_LABELS = {
-    "planning": "planning",
-    "building": "building",
-    "shipped":  "shipped",
-    "dormant":  "dormant",
-}
+CATEGORIES = [
+    ("robotics", "Robotics", "Robots, perception and planning, in simulation and on hardware"),
+    ("ml", "Machine learning", "ML systems, MLOps and applied models"),
+]
 
 
-CARD_TEMPLATE = """\
-                <article class="project-card{has_image_class}" data-category="{category}" data-status="{status}">
-                    {image_block}<div class="project-header">
-                        <h3 class="project-title"><a href="{url_attr}" class="project-title-link"{rel_attr}>{title}</a></h3>
-                        <span class="project-status status-{status}" title="Project status: {status_label}">{status_label}</span>
-                    </div>
-                    <p class="project-description">{description}</p>
-                    <div class="project-footer">
-                        <div class="project-tags">{tags}</div>
-                        <span class="project-signal">{signal}</span>
-                    </div>
-                </article>
+def esc(s) -> str:
+    return html.escape(str(s or ""))
+
+
+def links_html(p: dict) -> str:
+    links = p.get("links") or [{"label": "Code", "url": p.get("url", "#")}]
+    return " ".join(
+        f'<a href="{html.escape(l["url"], quote=True)}" target="_blank" rel="noopener noreferrer">{esc(l["label"])}</a>'
+        for l in links
+    )
+
+
+def row(p: dict, detailed: bool) -> str:
+    thumb = ""
+    if p.get("image"):
+        thumb = (
+            f'<a class="proj-thumb" href="{html.escape(p.get("url", "#"), quote=True)}" target="_blank" '
+            f'rel="noopener noreferrer" tabindex="-1" aria-hidden="true">'
+            f'<img src="/{html.escape(p["image"].lstrip("/"), quote=True)}" alt="" loading="lazy"></a>'
+        )
+    text = p.get("description") if detailed else (p.get("summary") or p.get("description"))
+    points = ""
+    if detailed and p.get("highlights"):
+        points = '<ul class="row-points">' + "".join(f"<li>{esc(h)}</li>" for h in p["highlights"]) + "</ul>"
+    tags = " · ".join(esc(t) for t in p.get("tags", []))
+    return f"""\
+            <li class="row proj">
+                {thumb}
+                <div class="proj-body">
+                    <div class="row-top"><h3>{esc(p.get("title"))}</h3><span class="row-date">{esc(p.get("year"))}</span></div>
+                    <p class="row-meta">{esc(p.get("kicker"))}</p>
+                    <p class="proj-desc">{esc(text)}</p>
+                    {points}
+                    <p class="proj-tags">{tags}</p>
+                    <p class="proj-links">{links_html(p)}</p>
+                </div>
+            </li>
 """
 
 
-def render_card(p: dict) -> str:
-    url = p.get("url", "#") or "#"
-    is_external = url.startswith("http://") or url.startswith("https://")
-    rel_attr = ' target="_blank" rel="noopener noreferrer"' if is_external else ""
-    tags_html = "".join(
-        f'<span class="project-tag">{html.escape(t)}</span>' for t in p.get("tags", [])
-    )
-    status = (p.get("status") or "shipped").lower()
-    image = p.get("image") or ""
-    if image:
-        alt = html.escape(p.get("title", "") + " preview")
-        image_block = (
-            f'<a class="project-image" href="{html.escape(url, quote=True)}"{rel_attr} aria-hidden="true" tabindex="-1">'
-            f'<img src="{html.escape(image, quote=True)}" alt="{alt}" loading="lazy" width="640" height="360"></a>'
-        )
-        has_image_class = " has-image"
-    else:
-        image_block = ""
-        has_image_class = ""
-    return CARD_TEMPLATE.format(
-        url_attr=html.escape(url, quote=True),
-        rel_attr=rel_attr,
-        title=html.escape(p.get("title", "Untitled")),
-        status=html.escape(status),
-        status_label=html.escape(STATUS_LABELS.get(status, status)),
-        signal=html.escape(str(p.get("signal", ""))),
-        description=html.escape(p.get("description", "")),
-        tags=tags_html,
-        category=html.escape((p.get("category") or "").lower()),
-        image_block=image_block,
-        has_image_class=has_image_class,
-    )
+def render_home(projects: list[dict]) -> str:
+    featured = [p for p in projects if p.get("featured")]
+    return '        <ul class="rows proj-rows">\n' + "".join(row(p, False) for p in featured) + "        </ul>\n"
 
 
-def render_category_filter(projects: list[dict]) -> str:
-    """Sidebar filter buttons mirroring the blog tag-filter UX."""
-    counts = Counter((p.get("category") or "").lower() for p in projects)
-    counts.pop("", None)
-    total = len(projects)
-    out = [
-        f'                <button class="tag-filter-btn is-active" data-category="">All '
-        f'<span class="tag-filter-count">({total})</span></button>'
-    ]
-    # Stable order: declared in CATEGORY_LABELS, only render those that have ≥1 project.
-    for slug in CATEGORY_LABELS:
-        if counts.get(slug):
-            out.append(
-                f'                <button class="tag-filter-btn" data-category="{slug}">'
-                f'{html.escape(CATEGORY_LABELS[slug])} '
-                f'<span class="tag-filter-count">({counts[slug]})</span></button>'
-            )
-    return "\n".join(out) + "\n"
+def render_work(projects: list[dict]) -> str:
+    out = []
+    for slug, title, sub in CATEGORIES:
+        group = [p for p in projects if (p.get("category") or "").lower() == slug]
+        if not group:
+            continue
+        group.sort(key=lambda p: (not p.get("featured"), -int(p.get("year") or 0)))
+        out.append(f"""\
+    <section id="{slug}" class="sec">
+        <div class="sec-head">
+            <div>
+                <h2>{esc(title)}</h2>
+                <p class="sec-sub">{esc(sub)}</p>
+            </div>
+        </div>
+        <ul class="rows proj-rows">
+{"".join(row(p, True) for p in group)}        </ul>
+    </section>
+""")
+    return "".join(out)
 
 
 def main() -> None:
     ap = argparse.ArgumentParser()
     ap.add_argument("--input", required=True)
-    ap.add_argument("--featured-out", required=True)
-    ap.add_argument("--all-out", required=True)
-    ap.add_argument("--category-filter-out", required=False)
+    ap.add_argument("--home-out", required=True)
+    ap.add_argument("--work-out", required=True)
     args = ap.parse_args()
-
-    with open(args.input) as f:
-        projects = json.load(f)
-
-    featured = [p for p in projects if p.get("featured")]
-    Path(args.featured_out).write_text("".join(render_card(p) for p in featured))
-    Path(args.all_out).write_text("".join(render_card(p) for p in projects))
-    if args.category_filter_out:
-        Path(args.category_filter_out).write_text(render_category_filter(projects))
+    projects = json.loads(Path(args.input).read_text())
+    Path(args.home_out).write_text(render_home(projects))
+    Path(args.work_out).write_text(render_work(projects))
 
 
 if __name__ == "__main__":

@@ -1,10 +1,10 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <title>Work | Ndukwe Chidubem</title>
-    <meta name="description" content="Projects and experiments in robotics, ROS2, and machine learning.">
-    <meta property="og:title" content="Work | Ndukwe Chidubem">
-    <meta property="og:description" content="Projects and experiments in robotics, ROS2, and machine learning.">
+    <title>Projects | Chidubem Ndukwe</title>
+    <meta name="description" content="Robotics and machine learning projects by Chidubem Ndukwe: autonomous robots, perception, path planning and production ML systems.">
+    <meta property="og:title" content="Projects | Chidubem Ndukwe">
+    <meta property="og:description" content="Robotics and machine learning projects by Chidubem Ndukwe.">
     <meta property="og:image" content="https://duks31.github.io/assets/og-home.png">
     <meta property="og:url" content="https://duks31.github.io/work.html">
     <link rel="canonical" href="https://duks31.github.io/work.html">
@@ -13,160 +13,180 @@
     <meta http-equiv="Content-Security-Policy" content="default-src 'self'; base-uri 'self'; object-src 'none'; frame-ancestors 'none'; img-src 'self' data:; script-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; connect-src 'self'; upgrade-insecure-requests">
     <meta name="referrer" content="no-referrer">
     <meta name="twitter:card" content="summary_large_image">
-    <link rel="icon" href="favicon.svg" type="image/svg+xml">
-    <link rel="apple-touch-icon" href="favicon.svg">
-    <link rel="mask-icon" href="favicon.svg" color="#0a0a0a">
-    <link rel="alternate" type="application/rss+xml" title="ndukwe chidubem" href="feed.xml">
-    <link rel="alternate" type="application/atom+xml" title="ndukwe chidubem (Atom)" href="feed.atom">
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+    <link rel="apple-touch-icon" href="/favicon.svg">
+    <link rel="mask-icon" href="/favicon.svg" color="#0a0a0a">
     <link rel="me" href="https://github.com/Duks31">
     <link rel="me" href="https://www.linkedin.com/in/chidubem-ndukwe-b8778920a/">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link rel="preload" href="assets/css/style.css?v=017d607" as="style">
-    <link rel="stylesheet" href="assets/css/style.css?v=017d607">
-    <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
-    <script src="assets/js/main.js?v=017d607" defer></script>
+    <link rel="preload" href="/assets/css/style.css?v=b074926" as="style">
+    <link rel="stylesheet" href="/assets/css/style.css?v=b074926">
+    <link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap" rel="stylesheet">
+    <script src="/assets/js/main.js?v=b074926" defer></script>
 </head>
-<body class="dark-mode">
-    <nav id="navbar" role="navigation" aria-label="Main navigation">
-        <div class="nav-container">
-            <div class="nav-left">
-                <a href="index.html" class="nav-logo" aria-label="Home">Ndukwe Chidubem</a>
-                <button id="theme-toggle" class="theme-toggle" aria-label="Toggle theme">
-                    <span id="theme-icon">
-                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                            <circle cx="12" cy="12" r="5"></circle>
-                            <line x1="12" y1="1" x2="12" y2="3"></line>
-                            <line x1="12" y1="21" x2="12" y2="23"></line>
-                            <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
-                            <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
-                            <line x1="1" y1="12" x2="3" y2="12"></line>
-                            <line x1="21" y1="12" x2="23" y2="12"></line>
-                            <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
-                            <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
-                        </svg>
-                    </span>
-                </button>
-            </div>
-            <div class="nav-right">
-                <div class="nav-links">
-                    <a href="index.html">Home</a>
-                    <a href="work.html">Work</a>
-                    <a href="blog.html">Blog</a>
-                    <a href="contact.html">Contact</a>
-                </div>
-            </div>
+<body class="dark-mode home" data-page="work">
+    <nav class="dock" aria-label="Main navigation">
+        <div class="dock-links">
+            <a href="/" data-nav="home">Home</a>
+            <a href="/work.html" data-nav="work">Projects</a>
+            <a href="/#experience" data-nav="experience">Experience</a>
+            <a href="/#freelance" data-nav="freelance">Freelance</a>
+            <a href="/#community" data-nav="community">Leadership</a>
+            <a href="/#writing" data-nav="writing">Writing</a>
+        </div>
+        <span class="dock-sep" aria-hidden="true"></span>
+        <div class="dock-icons">
+            <button id="theme-toggle" class="dock-icon" type="button" aria-label="Toggle light and dark theme"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg></button>
+            <a class="dock-icon js-email" href="mailto:chidubem%2Edev%40gmail%2Ecom" data-user="chidubem.dev" data-domain="gmail.com" aria-label="Email"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg></a>
+            <a class="dock-icon" href="https://www.linkedin.com/in/chidubem-ndukwe-b8778920a/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M8 10v7M8 7v.01M12 17v-4a2 2 0 0 1 4 0v4M12 10v7"/></svg></a>
+            <a class="dock-icon" href="https://github.com/Duks31" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 19c-4.3 1.4-4.3-2.5-6-3m12 5v-3.5c0-1 .1-1.4-.5-2 2.8-.3 5.5-1.4 5.5-6a4.6 4.6 0 0 0-1.3-3.2 4.2 4.2 0 0 0-.1-3.2s-1.1-.3-3.5 1.3a12.3 12.3 0 0 0-6.2 0C6.5 2.8 5.4 3.1 5.4 3.1a4.2 4.2 0 0 0-.1 3.2A4.6 4.6 0 0 0 4 9.5c0 4.6 2.7 5.7 5.5 6-.6.6-.6 1.2-.5 2V21"/></svg></a>
+            <a class="dock-icon" href="/assets/resume/chidubem_ndukwe_resume.pdf" aria-label="Résumé (PDF)"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M16 13H8M16 17H8"/></svg></a>
         </div>
     </nav>
+    <main id="main-content" class="page">
 
-    <main id="main-content">
-    <section class="work-page">
-        <div class="container">
-            <h1 class="page-title">All Projects</h1>
-            <p class="page-subtitle">A collection of things I have shipped, am building, or am still poking at.</p>
+    <header class="masthead">
+        <div>
+            <h1 class="masthead-name">Projects</h1>
+            <p class="masthead-tagline">Things I've built, what worked, and what didn't.</p>
+        </div>
+        <a class="masthead-cv" href="/">← Chidubem Ndukwe</a>
+    </header>
 
-            <section class="recent-prs" aria-label="Recent merged GitHub PRs">
-                <header class="recent-prs-header">
-                    <h2 class="recent-prs-title">Recent merged PRs</h2>
-                    <a class="recent-prs-link" href="https://github.com/Duks31?tab=overview" target="_blank" rel="noopener noreferrer">GitHub →</a>
-                </header>
-                <ul class="recent-prs-list">
-                    <li class="recent-pr"><a class="recent-pr-link" href="https://github.com/Duks31/AMMR/pull/21" target="_blank" rel="noopener noreferrer"><span class="recent-pr-repo">Duks31/AMMR</span><span class="recent-pr-title">Micro ros</span><span class="recent-pr-meta">#21 · 2026-05-04</span></a></li>
-                    <li class="recent-pr"><a class="recent-pr-link" href="https://github.com/Duks31/AMMR/pull/20" target="_blank" rel="noopener noreferrer"><span class="recent-pr-repo">Duks31/AMMR</span><span class="recent-pr-title">Cika manipulator</span><span class="recent-pr-meta">#20 · 2026-04-27</span></a></li>
-                    <li class="recent-pr"><a class="recent-pr-link" href="https://github.com/Duks31/AMMR/pull/19" target="_blank" rel="noopener noreferrer"><span class="recent-pr-repo">Duks31/AMMR</span><span class="recent-pr-title">micro ros init</span><span class="recent-pr-meta">#19 · 2026-04-18</span></a></li>
-                    <li class="recent-pr"><a class="recent-pr-link" href="https://github.com/Duks31/AMMR/pull/18" target="_blank" rel="noopener noreferrer"><span class="recent-pr-repo">Duks31/AMMR</span><span class="recent-pr-title">Perception</span><span class="recent-pr-meta">#18 · 2026-04-18</span></a></li>
-                    <li class="recent-pr"><a class="recent-pr-link" href="https://github.com/Duks31/AMMR/pull/17" target="_blank" rel="noopener noreferrer"><span class="recent-pr-repo">Duks31/AMMR</span><span class="recent-pr-title">Navigation</span><span class="recent-pr-meta">#17 · 2026-04-18</span></a></li>
-                </ul>
-            </section>
-
-            <div class="blog-layout">
-                <aside class="tag-filter" aria-label="Filter projects by category">
-                    <h2 class="tag-filter-heading">Filter by category</h2>
-                    <div class="tag-filter-list" role="group">
-                <button class="tag-filter-btn is-active" data-category="">All <span class="tag-filter-count">(6)</span></button>
-                <button class="tag-filter-btn" data-category="robotics">Robotics <span class="tag-filter-count">(3)</span></button>
-                <button class="tag-filter-btn" data-category="ml">ML <span class="tag-filter-count">(3)</span></button>
-                    </div>
-                </aside>
-                <div id="all-projects-container">
-                <article class="project-card" data-category="robotics" data-status="shipped">
-                    <div class="project-header">
-                        <h3 class="project-title"><a href="https://github.com/Duks31/AMMR" class="project-title-link" target="_blank" rel="noopener noreferrer">Cika: Autonomous Mobile Robot</a></h3>
-                        <span class="project-status status-shipped" title="Project status: shipped">shipped</span>
-                    </div>
-                    <p class="project-description">4WD skid-steer AMR running ROS2 Humble with SLAM Toolbox, Nav2, and EKF sensor fusion. RPLIDAR + OAK-D Lite for perception, YOLOv8 on-device waste detection, 6-DOF arm via MoveIt2. Capstone project, compute split across Raspberry Pi and laptop over a UART-to-ESP32 control bridge.</p>
-                    <div class="project-footer">
-                        <div class="project-tags"><span class="project-tag">ROS2</span><span class="project-tag">Nav2</span><span class="project-tag">SLAM</span><span class="project-tag">robotics</span></div>
-                        <span class="project-signal">capstone</span>
-                    </div>
-                </article>
-                <article class="project-card" data-category="ml" data-status="shipped">
-                    <div class="project-header">
-                        <h3 class="project-title"><a href="https://github.com/Duks31/fraud-detection-platform" class="project-title-link" target="_blank" rel="noopener noreferrer">Sentinel: Real-Time Fraud Detection Platform</a></h3>
-                        <span class="project-status status-shipped" title="Project status: shipped">shipped</span>
-                    </div>
-                    <p class="project-description">End-to-end MLOps platform for credit card fraud detection. Nine-container Docker Compose stack: Airflow, MLflow, Feast, FastAPI, PostgreSQL, MinIO, Redis, Streamlit. Sub-10ms feature serving, daily automated training pipeline.</p>
-                    <div class="project-footer">
-                        <div class="project-tags"><span class="project-tag">MLOps</span><span class="project-tag">Docker</span><span class="project-tag">Airflow</span><span class="project-tag">FastAPI</span></div>
-                        <span class="project-signal">97.7% acc</span>
-                    </div>
-                </article>
-                <article class="project-card" data-category="ml" data-status="shipped">
-                    <div class="project-header">
-                        <h3 class="project-title"><a href="https://github.com/Duks31/path-planner" class="project-title-link" target="_blank" rel="noopener noreferrer">Path Planning Algorithm Analysis</a></h3>
-                        <span class="project-status status-shipped" title="Project status: shipped">shipped</span>
-                    </div>
-                    <p class="project-description">Comparative study of BFS, DFS, A*, and a Genetic Algorithm on static and dynamic grid environments. Custom C++ visualization engine built with Raylib, benchmarked across a 100x100 grid with moving obstacles.</p>
-                    <div class="project-footer">
-                        <div class="project-tags"><span class="project-tag">C++</span><span class="project-tag">algorithms</span><span class="project-tag">Raylib</span></div>
-                        <span class="project-signal">A* 770μs</span>
-                    </div>
-                </article>
-                <article class="project-card" data-category="ml" data-status="shipped">
-                    <div class="project-header">
-                        <h3 class="project-title"><a href="https://github.com/Duks31/air_quality" class="project-title-link" target="_blank" rel="noopener noreferrer">Abuja PM2.5 Air Quality Forecasting</a></h3>
-                        <span class="project-status status-shipped" title="Project status: shipped">shipped</span>
-                    </div>
-                    <p class="project-description">XGBoost forecasting pipeline for Abuja PM2.5 levels, backed by a Hopsworks feature store with a GitHub Actions feature-training-inference (FTI) pipeline.</p>
-                    <div class="project-footer">
-                        <div class="project-tags"><span class="project-tag">XGBoost</span><span class="project-tag">MLOps</span><span class="project-tag">forecasting</span></div>
-                        <span class="project-signal">FTI pipeline</span>
-                    </div>
-                </article>
-                <article class="project-card" data-category="robotics" data-status="shipped">
-                    <div class="project-header">
-                        <h3 class="project-title"><a href="https://github.com/Duks31/robot-arm" class="project-title-link" target="_blank" rel="noopener noreferrer">Robot Arm (ROS2)</a></h3>
-                        <span class="project-status status-shipped" title="Project status: shipped">shipped</span>
-                    </div>
-                    <p class="project-description">6-DOF robotic arm simulated in Gazebo with URDF/XACRO modeling, ROS2 control, and Python scripting for motion commands.</p>
-                    <div class="project-footer">
-                        <div class="project-tags"><span class="project-tag">ROS2</span><span class="project-tag">Gazebo</span><span class="project-tag">URDF</span></div>
-                        <span class="project-signal">WIP</span>
-                    </div>
-                </article>
-                <article class="project-card" data-category="robotics" data-status="shipped">
-                    <div class="project-header">
-                        <h3 class="project-title"><a href="https://github.com/Duks31/control_drive" class="project-title-link" target="_blank" rel="noopener noreferrer">Control Drive: Modular Teleop Architecture</a></h3>
-                        <span class="project-status status-shipped" title="Project status: shipped">shipped</span>
-                    </div>
-                    <p class="project-description">Modular control package supporting keyboard, gamepad, and scripted input, all relaying through a common /cmd_vel topic for clean separation between input sources and robot control.</p>
-                    <div class="project-footer">
-                        <div class="project-tags"><span class="project-tag">ROS2</span><span class="project-tag">teleop</span><span class="project-tag">Gazebo</span></div>
-                        <span class="project-signal">v2</span>
-                    </div>
-                </article>
-                    <p class="blog-empty" hidden>No projects in this category yet.</p>
-                </div>
+    <section id="robotics" class="sec">
+        <div class="sec-head">
+            <div>
+                <h2>Robotics</h2>
+                <p class="sec-sub">Robots, perception and planning, in simulation and on hardware</p>
             </div>
         </div>
+        <ul class="rows proj-rows">
+            <li class="row proj">
+                <a class="proj-thumb" href="https://github.com/Duks31/AMMR" target="_blank" rel="noopener noreferrer" tabindex="-1" aria-hidden="true"><img src="/assets/img/projects/cika.jpg" alt="" loading="lazy"></a>
+                <div class="proj-body">
+                    <div class="row-top"><h3>Cika: Autonomous Mobile Manipulator</h3><span class="row-date">2026</span></div>
+                    <p class="row-meta">Capstone · Robotics</p>
+                    <p class="proj-desc">A 4WD skid-steer robot with a 6-DOF arm that finds litter, classifies it as paper or plastic, picks it up and sorts it into the right bin. ROS2 Humble on a Raspberry Pi 4B, with two ESP32s on a serial bridge for the drivetrain and the arm.</p>
+                    <ul class="row-points"><li>Perception: YOLOv8 runs on the OAK-D Lite; RPLIDAR C1, wheel odometry and IMU fused with an EKF; SLAM Toolbox and Nav2 for mapping and navigation; MoveIt2 for the arm.</li><li>27+ simulation iterations between Fusion 360 and Gazebo before the first working build. RTAB-Map and micro-ROS were dropped when they didn&#x27;t hold up on the Pi.</li><li>In simulation the full mission sorts all 5 waste items in a warehouse, with picks within about 2 cm. On hardware, navigation success was 58.3%, traced to skid-steer slip. The write-up publishes the misses alongside the wins.</li></ul>
+                    <p class="proj-tags">ROS2 · Nav2 · SLAM · MoveIt2 · YOLOv8 · ESP32</p>
+                    <p class="proj-links"><a href="https://github.com/Duks31/AMMR" target="_blank" rel="noopener noreferrer">Code &amp; write-up</a> <a href="https://youtu.be/yHWuX5piMto" target="_blank" rel="noopener noreferrer">Demo video</a> <a href="https://ncep.substack.com/p/why-your-next-autonomous-mobile-robot" target="_blank" rel="noopener noreferrer">Why ROS2 for AMRs</a></p>
+                </div>
+            </li>
+            <li class="row proj">
+                <a class="proj-thumb" href="https://github.com/Duks31/path-planner" target="_blank" rel="noopener noreferrer" tabindex="-1" aria-hidden="true"><img src="/assets/img/projects/path-planner.jpg" alt="" loading="lazy"></a>
+                <div class="proj-body">
+                    <div class="row-top"><h3>Path Planning Algorithm Analysis</h3><span class="row-date">2026</span></div>
+                    <p class="row-meta">C++ · Algorithms</p>
+                    <p class="proj-desc">BFS, DFS, A* and a genetic algorithm, benchmarked on a 100×100 grid with moving obstacles, using a custom C++ and Raylib visualiser. Results are logged to CSV and plotted in Python.</p>
+                    <ul class="row-points"><li>A* found the optimal 199-step path in 770 μs; BFS found the same path in 1,667 μs.</li><li>DFS was fastest at 284 μs, but its path was 2.7× longer. The genetic algorithm got stuck in local optima, and the write-up shows why.</li></ul>
+                    <p class="proj-tags">C++ · Raylib · A* · Genetic Algorithms</p>
+                    <p class="proj-links"><a href="https://github.com/Duks31/path-planner" target="_blank" rel="noopener noreferrer">Code</a></p>
+                </div>
+            </li>
+            <li class="row proj">
+                <a class="proj-thumb" href="https://github.com/Duks31/control_drive" target="_blank" rel="noopener noreferrer" tabindex="-1" aria-hidden="true"><img src="/assets/img/projects/control-drive.jpg" alt="" loading="lazy"></a>
+                <div class="proj-body">
+                    <div class="row-top"><h3>Control Drive: Modular Teleop for ROS2</h3><span class="row-date">2026</span></div>
+                    <p class="row-meta">Robotics</p>
+                    <p class="proj-desc">A differential-drive robot in Ignition Fortress with keyboard, PS4 gamepad and scripted control. Every input source publishes to /cmd_vel, and a single relay feeds the controller.</p>
+                    
+                    <p class="proj-tags">ROS2 · Gazebo · teleop</p>
+                    <p class="proj-links"><a href="https://github.com/Duks31/control_drive" target="_blank" rel="noopener noreferrer">Code</a></p>
+                </div>
+            </li>
+            <li class="row proj">
+                <a class="proj-thumb" href="https://github.com/Duks31/robot-arm" target="_blank" rel="noopener noreferrer" tabindex="-1" aria-hidden="true"><img src="/assets/img/projects/robot-arm.jpg" alt="" loading="lazy"></a>
+                <div class="proj-body">
+                    <div class="row-top"><h3>Robot Arm (ROS2)</h3><span class="row-date">2025</span></div>
+                    <p class="row-meta">Robotics</p>
+                    <p class="proj-desc">A 6-DOF arm modelled in URDF/XACRO and simulated in Gazebo, with ros2_control and Python scripts for motion commands. It was the groundwork for Cika&#x27;s manipulator.</p>
+                    
+                    <p class="proj-tags">ROS2 · Gazebo · URDF</p>
+                    <p class="proj-links"><a href="https://github.com/Duks31/robot-arm" target="_blank" rel="noopener noreferrer">Code</a></p>
+                </div>
+            </li>
+        </ul>
+    </section>
+    <section id="ml" class="sec">
+        <div class="sec-head">
+            <div>
+                <h2>Machine learning</h2>
+                <p class="sec-sub">ML systems, MLOps and applied models</p>
+            </div>
+        </div>
+        <ul class="rows proj-rows">
+            <li class="row proj">
+                <a class="proj-thumb" href="https://github.com/Duks31/gramai" target="_blank" rel="noopener noreferrer" tabindex="-1" aria-hidden="true"><img src="/assets/img/projects/gramai.jpg" alt="" loading="lazy"></a>
+                <div class="proj-body">
+                    <div class="row-top"><h3>GramAI: Offline Python Debugger</h3><span class="row-date">2026</span></div>
+                    <p class="row-meta">Hackathon · LLM</p>
+                    <p class="proj-desc">Paste a Python traceback, get a plain-English diagnosis and a concrete fix, with no internet. Built for developers who can&#x27;t count on data, power or Stack Overflow being there.</p>
+                    <ul class="row-points"><li>Qwen2.5-3B (Q4_K_M) through llama.cpp on a laptop CPU, chosen after benchmarking it against Phi-3.5-mini and Llama-3.2-3B.</li><li>Two-tier RAG over 48 hand-verified error patterns (MiniLM embeddings with a FAISS index) turns a wrong fix into the right one.</li><li>21.56 tokens/sec at 3.4 GB peak RAM.</li></ul>
+                    <p class="proj-tags">llama.cpp · RAG · FAISS · Qwen2.5</p>
+                    <p class="proj-links"><a href="https://github.com/Duks31/gramai" target="_blank" rel="noopener noreferrer">Code</a> <a href="https://devpost.com/software/gram-f6954y" target="_blank" rel="noopener noreferrer">Devpost</a></p>
+                </div>
+            </li>
+            <li class="row proj">
+                <a class="proj-thumb" href="https://github.com/Duks31/fraud-detection-platform" target="_blank" rel="noopener noreferrer" tabindex="-1" aria-hidden="true"><img src="/assets/img/projects/sentinel.jpg" alt="" loading="lazy"></a>
+                <div class="proj-body">
+                    <div class="row-top"><h3>Sentinel: Real-Time Fraud Detection Platform</h3><span class="row-date">2026</span></div>
+                    <p class="row-meta">MLOps</p>
+                    <p class="proj-desc">An end-to-end MLOps platform on a nine-service Docker Compose stack: Airflow for daily retraining, Feast with Redis for online features, MLflow for tracking and the model registry, MinIO for artifacts, and FastAPI plus Streamlit for serving and review.</p>
+                    <ul class="row-points"><li>Online features are served in under 10 ms from Redis, through Feast.</li><li>Debugged from the ground up: DNS between containers, DAG scheduling, Feast config, and MLflow artifact paths.</li><li>The baseline model is the next thing to fix: on heavily imbalanced fraud data it reaches 65% precision and 35% recall.</li></ul>
+                    <p class="proj-tags">Airflow · Feast · MLflow · FastAPI · Docker</p>
+                    <p class="proj-links"><a href="https://github.com/Duks31/fraud-detection-platform" target="_blank" rel="noopener noreferrer">Code</a> <a href="https://medium.com/@chidubemndukwe/beyond-the-notebook-architecting-a-real-time-mlops-platform-for-fraud-detection-38dbf523aec4" target="_blank" rel="noopener noreferrer">Write-up</a></p>
+                </div>
+            </li>
+            <li class="row proj">
+                <a class="proj-thumb" href="https://github.com/Duks31/Spare_Parts_demand_forecasting" target="_blank" rel="noopener noreferrer" tabindex="-1" aria-hidden="true"><img src="/assets/img/projects/spare-parts.jpg" alt="" loading="lazy"></a>
+                <div class="proj-body">
+                    <div class="row-top"><h3>Spare Parts Demand Forecasting (SLB prototype)</h3><span class="row-date">2025</span></div>
+                    <p class="row-meta">Internship · Forecasting</p>
+                    <p class="proj-desc">An internship prototype: a demand-forecasting model and Power BI dashboard that tackle inventory inefficiencies in oil-field spare parts, built from historical parts data with feature engineering, model training and validation.</p>
+                    
+                    <p class="proj-tags">Python · scikit-learn · Power BI · DAX</p>
+                    <p class="proj-links"><a href="https://github.com/Duks31/Spare_Parts_demand_forecasting" target="_blank" rel="noopener noreferrer">Code</a></p>
+                </div>
+            </li>
+            <li class="row proj">
+                <a class="proj-thumb" href="https://github.com/Duks31/ViT--Vision-Transformer-" target="_blank" rel="noopener noreferrer" tabindex="-1" aria-hidden="true"><img src="/assets/img/projects/vit.jpg" alt="" loading="lazy"></a>
+                <div class="proj-body">
+                    <div class="row-top"><h3>ViT from Scratch</h3><span class="row-date">2025</span></div>
+                    <p class="row-meta">Deep Learning</p>
+                    <p class="proj-desc">A Vision Transformer implemented from scratch in PyTorch: patch embeddings, multi-head self-attention and the classification head.</p>
+                    
+                    <p class="proj-tags">PyTorch · Transformers</p>
+                    <p class="proj-links"><a href="https://github.com/Duks31/ViT--Vision-Transformer-" target="_blank" rel="noopener noreferrer">Code</a></p>
+                </div>
+            </li>
+            <li class="row proj">
+                <a class="proj-thumb" href="https://github.com/Duks31/air_quality" target="_blank" rel="noopener noreferrer" tabindex="-1" aria-hidden="true"><img src="/assets/img/projects/air-quality.jpg" alt="" loading="lazy"></a>
+                <div class="proj-body">
+                    <div class="row-top"><h3>Abuja PM2.5 Air Quality Forecasting</h3><span class="row-date">2024</span></div>
+                    <p class="row-meta">MLOps · Forecasting</p>
+                    <p class="proj-desc">XGBoost forecasts of PM2.5 levels in Abuja, built on a Hopsworks feature store, with a feature/training/inference (FTI) pipeline scheduled on GitHub Actions.</p>
+                    
+                    <p class="proj-tags">XGBoost · Hopsworks · GitHub Actions</p>
+                    <p class="proj-links"><a href="https://github.com/Duks31/air_quality" target="_blank" rel="noopener noreferrer">Code</a></p>
+                </div>
+            </li>
+            <li class="row proj">
+                <a class="proj-thumb" href="https://github.com/Duks31/car_price-prediction" target="_blank" rel="noopener noreferrer" tabindex="-1" aria-hidden="true"><img src="/assets/img/projects/car-price.jpg" alt="" loading="lazy"></a>
+                <div class="proj-body">
+                    <div class="row-top"><h3>Car Price Prediction, End to End</h3><span class="row-date">2024</span></div>
+                    <p class="row-meta">ML</p>
+                    <p class="proj-desc">A Scrapy scraper feeding PostgreSQL, a tuned regression model, and FastAPI serving with a Gradio UI, all containerised with Docker and deployed through GitHub Actions CI/CD.</p>
+                    
+                    <p class="proj-tags">Scrapy · FastAPI · Docker · CI/CD</p>
+                    <p class="proj-links"><a href="https://github.com/Duks31/car_price-prediction" target="_blank" rel="noopener noreferrer">Code</a></p>
+                </div>
+            </li>
+        </ul>
     </section>
     </main>
-
     <footer class="footer" role="contentinfo">
-        <div class="container">
-            <p>© 2026 Ndukwe Chidubem</p>
-            <p class="footer-feedback">Found a bug or have a sharper take? <a class="js-email" href="mailto:chidubemjan31%40gmail%2Ecom" data-user="chidubemjan31" data-domain="gmail.com">Email me</a> or <a href="https://github.com/Duks31/Duks31.github.io" target="_blank" rel="noopener noreferrer">open a PR</a>.</p>
-        </div>
+        <p>© 2026 Chidubem Ndukwe · <a href="https://github.com/Duks31/Duks31.github.io" target="_blank" rel="noopener noreferrer">Source</a></p>
     </footer>
 </body>
 </html>

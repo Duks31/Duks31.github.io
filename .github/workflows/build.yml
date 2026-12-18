@@ -23,13 +23,9 @@ jobs:
       - uses: actions/checkout@v4
         with:
           fetch-depth: 0  # build.sh stamps git short SHA into asset URLs
-      - name: Install pandoc
-        run: sudo apt-get update && sudo apt-get install -y pandoc
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
-      - name: Install Python deps (Pillow for OG images)
-        run: pip install --upgrade Pillow
       - name: Build site
         run: ./scripts/build.sh
       - name: Upload artifact

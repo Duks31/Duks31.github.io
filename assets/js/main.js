@@ -434,3 +434,36 @@ document.addEventListener('DOMContentLoaded', () => {
         });
     });
 });
+
+// Floating dock: highlight the current page, and on the home page the section
+// currently in view.
+document.addEventListener('DOMContentLoaded', () => {
+    const links = Array.from(document.querySelectorAll('.dock-links a[data-nav]'));
+    if (!links.length) return;
+    const setActive = (key) => links.forEach((a) => a.classList.toggle('is-active', a.dataset.nav === key));
+    const page = document.body.dataset.page;
+    if (page !== 'home') {
+        setActive(page === 'work' ? 'work' : '');
+        return;
+    }
+    const ids = ['work', 'experience', 'freelance', 'community', 'writing'];
+    const sections = ids.map((id) => document.getElementById(id)).filter(Boolean);
+    const update = () => {
+        const mark = window.innerHeight * 0.35;
+        let current = 'home';
+        for (const s of sections) {
+            if (s.getBoundingClientRect().top <= mark) current = s.id;
+        }
+        if (window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 4) {
+            current = sections.length ? sections[sections.length - 1].id : current;
+        }
+        setActive(current);
+    };
+    let ticking = false;
+    window.addEventListener('scroll', () => {
+        if (ticking) return;
+        ticking = true;
+        requestAnimationFrame(() => { update(); ticking = false; });
+    }, { passive: true });
+    update();
+});

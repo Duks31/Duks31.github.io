@@ -1,11 +1,15 @@
 {
-  "name": "Ndukwe Chidubem",
-  "tagline": "Solving problems with Machine learning and building robots with AI",
+  "name": "Chidubem Ndukwe",
+  "tagline": "Physical and industrial AI: robotics, perception, and the ML systems behind them.",
   "site_url": "https://duks31.github.io",
-  "site_title": "ndukwe chidubem",
-  "site_description": "Notes on ROS2 robotics, MLOps, and machine learning systems",
+  "site_title": "chidubem ndukwe",
+  "site_description": "Chidubem Ndukwe, mechatronics engineer in Abuja, Nigeria, working on physical and industrial AI: autonomous robots, perception and production ML systems.",
   "email": "chidubem.dev@gmail.com",
   "github": "Duks31",
   "linkedin": "chidubem-ndukwe-b8778920a",
-  "og_image": "https://duks31.github.io/assets/og-home.png"
+  "og_image": "https://duks31.github.io/assets/og-home.png",
+  "x": "ChidubemNdukwe",
+  "kaggle": "chidubemndukwe",
+  "substack": "https://ncep.substack.com",
+  "medium": "https://medium.com/@chidubemndukwe"
 }

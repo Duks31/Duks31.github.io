@@ -1,62 +1,243 @@
 [
   {
-    "title": "Cika: Autonomous Mobile Robot",
-    "description": "4WD skid-steer AMR running ROS2 Humble with SLAM Toolbox, Nav2, and EKF sensor fusion. RPLIDAR + OAK-D Lite for perception, YOLOv8 on-device waste detection, 6-DOF arm via MoveIt2. Capstone project, compute split across Raspberry Pi and laptop over a UART-to-ESP32 control bridge.",
-    "tags": ["ROS2", "Nav2", "SLAM", "robotics"],
+    "title": "Cika: Autonomous Mobile Manipulator",
+    "kicker": "Capstone · Robotics",
+    "description": "A 4WD skid-steer robot with a 6-DOF arm that finds litter, classifies it as paper or plastic, picks it up and sorts it into the right bin. ROS2 Humble on a Raspberry Pi 4B, with two ESP32s on a serial bridge for the drivetrain and the arm.",
+    "highlights": [
+      "Perception: YOLOv8 runs on the OAK-D Lite; RPLIDAR C1, wheel odometry and IMU fused with an EKF; SLAM Toolbox and Nav2 for mapping and navigation; MoveIt2 for the arm.",
+      "27+ simulation iterations between Fusion 360 and Gazebo before the first working build. RTAB-Map and micro-ROS were dropped when they didn't hold up on the Pi.",
+      "In simulation the full mission sorts all 5 waste items in a warehouse, with picks within about 2 cm. On hardware, navigation success was 58.3%, traced to skid-steer slip. The write-up publishes the misses alongside the wins."
+    ],
+    "tags": [
+      "ROS2",
+      "Nav2",
+      "SLAM",
+      "MoveIt2",
+      "YOLOv8",
+      "ESP32"
+    ],
     "category": "robotics",
     "status": "shipped",
-    "signal": "capstone",
+    "signal": "5/5 sorted in sim",
     "url": "https://github.com/Duks31/AMMR",
-    "featured": true
+    "image": "assets/img/projects/cika.jpg",
+    "links": [
+      {
+        "label": "Code & write-up",
+        "url": "https://github.com/Duks31/AMMR"
+      },
+      {
+        "label": "Demo video",
+        "url": "https://youtu.be/yHWuX5piMto"
+      },
+      {
+        "label": "Why ROS2 for AMRs",
+        "url": "https://ncep.substack.com/p/why-your-next-autonomous-mobile-robot"
+      }
+    ],
+    "featured": true,
+    "year": "2026",
+    "summary": "A 4WD robot with a 6-DOF arm that finds litter, tells paper from plastic, picks it up and sorts it. It runs ROS2 on a Raspberry Pi, with YOLOv8 on an OAK-D Lite, EKF sensor fusion, SLAM Toolbox, Nav2 and MoveIt2. It took 27+ simulation iterations to reach the first working build. In simulation it sorts all five items with picks within 2 cm; on hardware, navigation succeeded 58.3% of the time, which the write-up traces to wheel slip."
+  },
+  {
+    "title": "GramAI: Offline Python Debugger",
+    "kicker": "Hackathon · LLM",
+    "description": "Paste a Python traceback, get a plain-English diagnosis and a concrete fix, with no internet. Built for developers who can't count on data, power or Stack Overflow being there.",
+    "highlights": [
+      "Qwen2.5-3B (Q4_K_M) through llama.cpp on a laptop CPU, chosen after benchmarking it against Phi-3.5-mini and Llama-3.2-3B.",
+      "Two-tier RAG over 48 hand-verified error patterns (MiniLM embeddings with a FAISS index) turns a wrong fix into the right one.",
+      "21.56 tokens/sec at 3.4 GB peak RAM."
+    ],
+    "tags": [
+      "llama.cpp",
+      "RAG",
+      "FAISS",
+      "Qwen2.5"
+    ],
+    "category": "ml",
+    "status": "shipped",
+    "signal": "21.6 tok/s on CPU",
+    "url": "https://github.com/Duks31/gramai",
+    "image": "assets/img/projects/gramai.jpg",
+    "links": [
+      {
+        "label": "Code",
+        "url": "https://github.com/Duks31/gramai"
+      },
+      {
+        "label": "Devpost",
+        "url": "https://devpost.com/software/gram-f6954y"
+      }
+    ],
+    "featured": true,
+    "year": "2026",
+    "summary": "An offline Python debugger. Paste a traceback, get a plain-English diagnosis and a fix, with no internet. It runs Qwen2.5-3B through llama.cpp on a laptop CPU, with RAG over 48 hand-verified error patterns. 21.6 tokens/sec at 3.4 GB of RAM."
   },
   {
     "title": "Sentinel: Real-Time Fraud Detection Platform",
-    "description": "End-to-end MLOps platform for credit card fraud detection. Nine-container Docker Compose stack: Airflow, MLflow, Feast, FastAPI, PostgreSQL, MinIO, Redis, Streamlit. Sub-10ms feature serving, daily automated training pipeline.",
-    "tags": ["MLOps", "Docker", "Airflow", "FastAPI"],
+    "kicker": "MLOps",
+    "description": "An end-to-end MLOps platform on a nine-service Docker Compose stack: Airflow for daily retraining, Feast with Redis for online features, MLflow for tracking and the model registry, MinIO for artifacts, and FastAPI plus Streamlit for serving and review.",
+    "highlights": [
+      "Online features are served in under 10 ms from Redis, through Feast.",
+      "Debugged from the ground up: DNS between containers, DAG scheduling, Feast config, and MLflow artifact paths.",
+      "The baseline model is the next thing to fix: on heavily imbalanced fraud data it reaches 65% precision and 35% recall."
+    ],
+    "tags": [
+      "Airflow",
+      "Feast",
+      "MLflow",
+      "FastAPI",
+      "Docker"
+    ],
     "category": "ml",
-    "status": "shipped",
-    "signal": "97.7% acc",
+    "status": "building",
+    "signal": "<10 ms features",
     "url": "https://github.com/Duks31/fraud-detection-platform",
-    "featured": true
+    "image": "assets/img/projects/sentinel.jpg",
+    "links": [
+      {
+        "label": "Code",
+        "url": "https://github.com/Duks31/fraud-detection-platform"
+      },
+      {
+        "label": "Write-up",
+        "url": "https://medium.com/@chidubemndukwe/beyond-the-notebook-architecting-a-real-time-mlops-platform-for-fraud-detection-38dbf523aec4"
+      }
+    ],
+    "featured": true,
+    "year": "2026",
+    "summary": "An end-to-end MLOps platform for fraud detection on nine Docker services: Airflow for daily retraining, Feast and Redis for online features in under 10 ms, MLflow for the model registry, and FastAPI for serving. The next step is raising the baseline model's recall."
   },
   {
     "title": "Path Planning Algorithm Analysis",
-    "description": "Comparative study of BFS, DFS, A*, and a Genetic Algorithm on static and dynamic grid environments. Custom C++ visualization engine built with Raylib, benchmarked across a 100x100 grid with moving obstacles.",
-    "tags": ["C++", "algorithms", "Raylib"],
+    "kicker": "C++ · Algorithms",
+    "description": "BFS, DFS, A* and a genetic algorithm, benchmarked on a 100×100 grid with moving obstacles, using a custom C++ and Raylib visualiser. Results are logged to CSV and plotted in Python.",
+    "highlights": [
+      "A* found the optimal 199-step path in 770 μs; BFS found the same path in 1,667 μs.",
+      "DFS was fastest at 284 μs, but its path was 2.7× longer. The genetic algorithm got stuck in local optima, and the write-up shows why."
+    ],
+    "tags": [
+      "C++",
+      "Raylib",
+      "A*",
+      "Genetic Algorithms"
+    ],
+    "category": "robotics",
+    "status": "shipped",
+    "signal": "A* 770 μs",
+    "url": "https://github.com/Duks31/path-planner",
+    "image": "assets/img/projects/path-planner.jpg",
+    "links": [
+      {
+        "label": "Code",
+        "url": "https://github.com/Duks31/path-planner"
+      }
+    ],
+    "featured": true,
+    "year": "2026",
+    "summary": "BFS, DFS, A* and a genetic algorithm, benchmarked on a 100×100 grid with moving obstacles in a custom C++ and Raylib visualiser. A* found the optimal path in 770 μs, against 1,667 μs for BFS. The genetic algorithm got stuck, and the analysis shows why."
+  },
+  {
+    "title": "Spare Parts Demand Forecasting (SLB prototype)",
+    "kicker": "Internship · Forecasting",
+    "description": "An internship prototype: a demand-forecasting model and Power BI dashboard that tackle inventory inefficiencies in oil-field spare parts, built from historical parts data with feature engineering, model training and validation.",
+    "tags": [
+      "Python",
+      "scikit-learn",
+      "Power BI",
+      "DAX"
+    ],
     "category": "ml",
     "status": "shipped",
-    "signal": "A* 770μs",
-    "url": "https://github.com/Duks31/path-planner",
-    "featured": true
+    "signal": "prototype",
+    "url": "https://github.com/Duks31/Spare_Parts_demand_forecasting",
+    "featured": false,
+    "year": "2025",
+    "image": "assets/img/projects/spare-parts.jpg"
   },
   {
     "title": "Abuja PM2.5 Air Quality Forecasting",
-    "description": "XGBoost forecasting pipeline for Abuja PM2.5 levels, backed by a Hopsworks feature store with a GitHub Actions feature-training-inference (FTI) pipeline.",
-    "tags": ["XGBoost", "MLOps", "forecasting"],
+    "kicker": "MLOps · Forecasting",
+    "description": "XGBoost forecasts of PM2.5 levels in Abuja, built on a Hopsworks feature store, with a feature/training/inference (FTI) pipeline scheduled on GitHub Actions.",
+    "tags": [
+      "XGBoost",
+      "Hopsworks",
+      "GitHub Actions"
+    ],
     "category": "ml",
     "status": "shipped",
     "signal": "FTI pipeline",
     "url": "https://github.com/Duks31/air_quality",
-    "featured": false
+    "image": "assets/img/projects/air-quality.jpg",
+    "featured": false,
+    "year": "2024"
+  },
+  {
+    "title": "Control Drive: Modular Teleop for ROS2",
+    "kicker": "Robotics",
+    "description": "A differential-drive robot in Ignition Fortress with keyboard, PS4 gamepad and scripted control. Every input source publishes to /cmd_vel, and a single relay feeds the controller.",
+    "tags": [
+      "ROS2",
+      "Gazebo",
+      "teleop"
+    ],
+    "category": "robotics",
+    "status": "shipped",
+    "signal": "3 input modes",
+    "url": "https://github.com/Duks31/control_drive",
+    "featured": false,
+    "year": "2026",
+    "image": "assets/img/projects/control-drive.jpg"
   },
   {
     "title": "Robot Arm (ROS2)",
-    "description": "6-DOF robotic arm simulated in Gazebo with URDF/XACRO modeling, ROS2 control, and Python scripting for motion commands.",
-    "tags": ["ROS2", "Gazebo", "URDF"],
+    "kicker": "Robotics",
+    "description": "A 6-DOF arm modelled in URDF/XACRO and simulated in Gazebo, with ros2_control and Python scripts for motion commands. It was the groundwork for Cika's manipulator.",
+    "tags": [
+      "ROS2",
+      "Gazebo",
+      "URDF"
+    ],
     "category": "robotics",
-    "status": "shipped",
-    "signal": "WIP",
+    "status": "dormant",
+    "signal": "6-DOF",
     "url": "https://github.com/Duks31/robot-arm",
-    "featured": false
+    "featured": false,
+    "year": "2025",
+    "image": "assets/img/projects/robot-arm.jpg"
   },
   {
-    "title": "Control Drive: Modular Teleop Architecture",
-    "description": "Modular control package supporting keyboard, gamepad, and scripted input, all relaying through a common /cmd_vel topic for clean separation between input sources and robot control.",
-    "tags": ["ROS2", "teleop", "Gazebo"],
-    "category": "robotics",
+    "title": "Car Price Prediction, End to End",
+    "kicker": "ML",
+    "description": "A Scrapy scraper feeding PostgreSQL, a tuned regression model, and FastAPI serving with a Gradio UI, all containerised with Docker and deployed through GitHub Actions CI/CD.",
+    "tags": [
+      "Scrapy",
+      "FastAPI",
+      "Docker",
+      "CI/CD"
+    ],
+    "category": "ml",
     "status": "shipped",
-    "signal": "v2",
-    "url": "https://github.com/Duks31/control_drive",
-    "featured": false
+    "signal": "scrape → deploy",
+    "url": "https://github.com/Duks31/car_price-prediction",
+    "featured": false,
+    "year": "2024",
+    "image": "assets/img/projects/car-price.jpg"
+  },
+  {
+    "title": "ViT from Scratch",
+    "kicker": "Deep Learning",
+    "description": "A Vision Transformer implemented from scratch in PyTorch: patch embeddings, multi-head self-attention and the classification head.",
+    "tags": [
+      "PyTorch",
+      "Transformers"
+    ],
+    "category": "ml",
+    "status": "shipped",
+    "signal": "from scratch",
+    "url": "https://github.com/Duks31/ViT--Vision-Transformer-",
+    "featured": false,
+    "year": "2025",
+    "image": "assets/img/projects/vit.jpg"
   }
 ]

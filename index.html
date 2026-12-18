@@ -1,339 +1,291 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
-    <title>Ndukwe Chidubem | Digital Garden</title>
-    <meta name="description" content="Notes on ROS2 robotics, MLOps, and machine learning systems">
-    <meta property="og:title" content="Ndukwe Chidubem | Digital Garden">
-    <meta property="og:description" content="Notes on ROS2 robotics, MLOps, and machine learning systems">
+    <title>Chidubem Ndukwe</title>
+    <meta name="description" content="Chidubem Ndukwe, mechatronics engineer in Abuja, Nigeria, working on physical and industrial AI: autonomous robots, perception and production ML systems.">
+    <meta property="og:title" content="Chidubem Ndukwe">
+    <meta property="og:description" content="Chidubem Ndukwe, mechatronics engineer in Abuja, Nigeria, working on physical and industrial AI: autonomous robots, perception and production ML systems.">
     <meta property="og:image" content="https://duks31.github.io/assets/og-home.png">
     <meta property="og:url" content="https://duks31.github.io/">
     <link rel="canonical" href="https://duks31.github.io/">
-    <meta charset="UTF-8">
+<meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta http-equiv="Content-Security-Policy"
-        content="default-src 'self'; base-uri 'self'; object-src 'none'; frame-ancestors 'none'; img-src 'self' data:; script-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; connect-src 'self'; upgrade-insecure-requests">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; base-uri 'self'; object-src 'none'; frame-ancestors 'none'; img-src 'self' data:; script-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; connect-src 'self'; upgrade-insecure-requests">
     <meta name="referrer" content="no-referrer">
     <meta name="twitter:card" content="summary_large_image">
-    <link rel="icon" href="favicon.svg" type="image/svg+xml">
-    <link rel="apple-touch-icon" href="favicon.svg">
-    <link rel="mask-icon" href="favicon.svg" color="#0a0a0a">
-    <link rel="alternate" type="application/rss+xml" title="ndukwe chidubem" href="feed.xml">
-    <link rel="alternate" type="application/atom+xml" title="ndukwe chidubem (Atom)" href="feed.atom">
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+    <link rel="apple-touch-icon" href="/favicon.svg">
+    <link rel="mask-icon" href="/favicon.svg" color="#0a0a0a">
     <link rel="me" href="https://github.com/Duks31">
     <link rel="me" href="https://www.linkedin.com/in/chidubem-ndukwe-b8778920a/">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link rel="preload" href="assets/css/style.css?v=017d607" as="style">
-    <link rel="stylesheet" href="assets/css/style.css?v=017d607">
-    <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
-    <script src="assets/js/main.js?v=017d607" defer></script>
+    <link rel="preload" href="/assets/css/style.css?v=b074926" as="style">
+    <link rel="stylesheet" href="/assets/css/style.css?v=b074926">
+    <link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap" rel="stylesheet">
+    <script src="/assets/js/main.js?v=b074926" defer></script>
     <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "Person",
-  "name": "Ndukwe Chidubem",
+  "name": "Chidubem Ndukwe",
   "url": "https://duks31.github.io/",
+  "image": "https://duks31.github.io/assets/img/chidubem.jpg",
   "email": "mailto:chidubem.dev@gmail.com",
+  "jobTitle": "Robotics and Machine Learning Engineer",
+  "address": {"@type": "PostalAddress", "addressLocality": "Abuja", "addressCountry": "NG"},
+  "alumniOf": {"@type": "CollegeOrUniversity", "name": "Nile University of Nigeria"},
   "sameAs": [
     "https://github.com/Duks31",
-    "https://www.linkedin.com/in/chidubem-ndukwe-b8778920a/"
-  ],
-  "jobTitle": "Mechatronics Engineer / ML & Robotics",
-  "affiliation": {
-    "@type": "EducationalOrganization",
-    "name": "Nile University of Nigeria"
-  }
+    "https://www.linkedin.com/in/chidubem-ndukwe-b8778920a/",
+    "https://x.com/ChidubemNdukwe",
+    "https://www.kaggle.com/chidubemndukwe",
+    "https://ncep.substack.com",
+    "https://medium.com/@chidubemndukwe"
+  ]
 }
     </script>
 </head>
-
-<body class="dark-mode">
-    <nav id="navbar" role="navigation" aria-label="Main navigation">
-        <div class="nav-container">
-            <div class="nav-left">
-                <a href="index.html" class="nav-logo" aria-label="Home">Ndukwe Chidubem</a>
-                <button id="theme-toggle" class="theme-toggle" aria-label="Toggle theme">
-                    <span id="theme-icon">
-                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
-                            stroke-width="2">
-                            <circle cx="12" cy="12" r="5"></circle>
-                            <line x1="12" y1="1" x2="12" y2="3"></line>
-                            <line x1="12" y1="21" x2="12" y2="23"></line>
-                            <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
-                            <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
-                            <line x1="1" y1="12" x2="3" y2="12"></line>
-                            <line x1="21" y1="12" x2="23" y2="12"></line>
-                            <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
-                            <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
-                        </svg>
-                    </span>
-                </button>
-            </div>
-            <div class="nav-right">
-                <div class="nav-links">
-                    <a href="index.html">Home</a>
-                    <a href="work.html">Work</a>
-                    <a href="blog.html">Blog</a>
-                    <a href="contact.html">Contact</a>
-                </div>
-            </div>
+<body class="dark-mode home" data-page="home">
+    <nav class="dock" aria-label="Main navigation">
+        <div class="dock-links">
+            <a href="/" data-nav="home">Home</a>
+            <a href="/work.html" data-nav="work">Projects</a>
+            <a href="/#experience" data-nav="experience">Experience</a>
+            <a href="/#freelance" data-nav="freelance">Freelance</a>
+            <a href="/#community" data-nav="community">Leadership</a>
+            <a href="/#writing" data-nav="writing">Writing</a>
+        </div>
+        <span class="dock-sep" aria-hidden="true"></span>
+        <div class="dock-icons">
+            <button id="theme-toggle" class="dock-icon" type="button" aria-label="Toggle light and dark theme"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg></button>
+            <a class="dock-icon js-email" href="mailto:chidubem%2Edev%40gmail%2Ecom" data-user="chidubem.dev" data-domain="gmail.com" aria-label="Email"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg></a>
+            <a class="dock-icon" href="https://www.linkedin.com/in/chidubem-ndukwe-b8778920a/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M8 10v7M8 7v.01M12 17v-4a2 2 0 0 1 4 0v4M12 10v7"/></svg></a>
+            <a class="dock-icon" href="https://github.com/Duks31" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 19c-4.3 1.4-4.3-2.5-6-3m12 5v-3.5c0-1 .1-1.4-.5-2 2.8-.3 5.5-1.4 5.5-6a4.6 4.6 0 0 0-1.3-3.2 4.2 4.2 0 0 0-.1-3.2s-1.1-.3-3.5 1.3a12.3 12.3 0 0 0-6.2 0C6.5 2.8 5.4 3.1 5.4 3.1a4.2 4.2 0 0 0-.1 3.2A4.6 4.6 0 0 0 4 9.5c0 4.6 2.7 5.7 5.5 6-.6.6-.6 1.2-.5 2V21"/></svg></a>
+            <a class="dock-icon" href="/assets/resume/chidubem_ndukwe_resume.pdf" aria-label="Résumé (PDF)"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M16 13H8M16 17H8"/></svg></a>
         </div>
     </nav>
-    <main id="main-content">
-        <!-- Hero Section -->
-        <section id="home" class="hero">
-            <div class="container">
-                <div class="hero-content">
-                    <h1 class="hero-greeting">Hi!</h1>
-                    <div class="hero-spacer"></div>
-                    <p class="hero-intro">I'm Chidubem, a Mechatronics Engineer. I build robots and the Machine Learning
-                        Systems.</p>
-                    <p class="hero-status">Open to Machine Learning and Robotics engineering roles. Best way to reach
-                        me: <a class="js-email" href="mailto:chidubemjan31%40gmail%2Ecom" data-user="chidubemjan31"
-                            data-domain="gmail.com">email</a>.</p>
-                    <!-- Quick Links -->
-                    <div class="quick-links">
-                        <a href="https://github.com/Duks31" target="_blank" rel="noopener noreferrer"
-                            class="btn btn-primary">
-                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
-                                stroke-width="2">
-                                <path
-                                    d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22">
-                                </path>
-                            </svg>
-                            GitHub
-                        </a>
-                        <a href="assets/resume/chidubem_ndukwe_resume.pdf" class="btn btn-secondary">
-                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
-                                stroke-width="2">
-                                <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
-                                <polyline points="14 2 14 8 20 8"></polyline>
-                                <line x1="16" y1="13" x2="8" y2="13"></line>
-                                <line x1="16" y1="17" x2="8" y2="17"></line>
-                                <polyline points="10 9 9 9 8 9"></polyline>
-                            </svg>
-                            Resume
-                        </a>
-                    </div>
-                </div>
+    <main id="main-content" class="page">
+
+    <header class="masthead">
+        <div>
+            <h1 class="masthead-name">Chidubem Ndukwe</h1>
+            <p class="masthead-tagline">Physical and industrial AI: robotics, perception, and the ML systems behind them.</p>
+        </div>
+        <a class="masthead-cv" href="assets/resume/chidubem_ndukwe_resume.pdf"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M16 13H8M16 17H8"/></svg>Résumé</a>
+    </header>
+
+    <section id="about" class="bio">
+        <img class="bio-photo" src="assets/img/chidubem.jpg" alt="Chidubem Ndukwe" width="240" height="240">
+        <p>I'm a mechatronics engineer in Abuja, Nigeria, working towards physical and industrial AI: robots and learning systems that do real work in real environments. I build autonomous robots end to end, from ESP32 firmware and sensor fusion up to perception and navigation, and the ML systems that keep models working after they're deployed.</p>
+        <p>I graduated with First Class Honours (CGPA 4.83/5.0) in Mechatronics Engineering from Nile University of Nigeria. My capstone, <a href="https://github.com/Duks31/AMMR" target="_blank" rel="noopener noreferrer">Cika</a>, is a mobile manipulator that finds litter, tells paper from plastic, and picks it up and sorts it. At SLB I worked on oil-field equipment for coiled tubing and high-pressure pumping. Functional testing of 10+ nitrogen pump systems there contributed to a 30% reduction in equipment downtime. I've also interned at Seplat Energy and Hamoye.</p>
+        <p>Outside of building, I'm Vice President of IEEE at Nile University, where I organise conferences on AI and semiconductors in Africa. I also write <a href="https://ncep.substack.com" target="_blank" rel="noopener noreferrer">The Nerd Stack</a>, a newsletter that breaks down how real robotics and ML systems are built.</p>
+        <p>I'm open to robotics and ML engineering roles. The best way to reach me is <a class="js-email" href="mailto:chidubem%2Edev%40gmail%2Ecom" data-user="chidubem.dev" data-domain="gmail.com">email</a>.</p>
+    </section>
+
+    <ul class="links-row" aria-label="Elsewhere">
+        <li><a class="js-email" href="mailto:chidubem%2Edev%40gmail%2Ecom" data-user="chidubem.dev" data-domain="gmail.com" aria-label="Email"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg><span>Email</span></a></li>
+        <li><a href="https://x.com/ChidubemNdukwe" target="_blank" rel="noopener noreferrer" aria-label="X"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4l11.7 16H20L8.3 4zM4 20l6.8-6.8M13.2 10.8 20 4"/></svg><span>ChidubemNdukwe</span></a></li>
+        <li><a href="https://www.linkedin.com/in/chidubem-ndukwe-b8778920a/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M8 10v7M8 7v.01M12 17v-4a2 2 0 0 1 4 0v4M12 10v7"/></svg><span>LinkedIn</span></a></li>
+        <li><a href="https://github.com/Duks31" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 19c-4.3 1.4-4.3-2.5-6-3m12 5v-3.5c0-1 .1-1.4-.5-2 2.8-.3 5.5-1.4 5.5-6a4.6 4.6 0 0 0-1.3-3.2 4.2 4.2 0 0 0-.1-3.2s-1.1-.3-3.5 1.3a12.3 12.3 0 0 0-6.2 0C6.5 2.8 5.4 3.1 5.4 3.1a4.2 4.2 0 0 0-.1 3.2A4.6 4.6 0 0 0 4 9.5c0 4.6 2.7 5.7 5.5 6-.6.6-.6 1.2-.5 2V21"/></svg><span>Duks31</span></a></li>
+        <li><a href="https://www.kaggle.com/chidubemndukwe" target="_blank" rel="noopener noreferrer" aria-label="Kaggle"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 3v18M17 4l-8 9M10 12l7 8"/></svg><span>Kaggle</span></a></li>
+        <li><a href="https://ncep.substack.com" target="_blank" rel="noopener noreferrer" aria-label="Substack"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h14M5 8h14M5 12h14v8l-7-4-7 4z"/></svg><span>Newsletter</span></a></li>
+    </ul>
+
+    <section id="work" class="sec">
+        <div class="sec-head">
+            <div>
+                <h2>Projects</h2>
+                <p class="sec-sub">From simulation to hardware, and from notebooks to production</p>
             </div>
-        </section>
-        <!-- About Section -->
-        <section id="about" class="section section-white">
-            <div class="container">
-                <h2 class="section-title">About<span class="section-kicker" aria-hidden="true">0x08 :: Robotics and ML
-                        systems.</span></h2>
-                <div class="about-content">
-                    <p class="about-paragraph">Mechatronics Engineer interested in the intersection of Robotics and AI,
-                        and I also build Machine Learning systems that solve problems</p>
-                    <p class="about-paragraph">Outside of building, I write <a href="https://ncep.substack.com/"
-                            target="_blank" rel="noopener noreferrer">The Nerd Stack</a>, a newsletter on robotics,
-                        MLOps, and ROS2, and occasionally on <a href="https://medium.com/@chidubemndukwe"
-                            target="_blank" rel="noopener noreferrer">Medium</a>.</p>
-                    <div class="about-details">
-                        <div class="detail-group">
-                            <span class="detail-label">Currently</span>
-                            <span class="detail-item"><span class="status-dot status-dot-active"
-                                    aria-hidden="true"></span>Stealth...</span>
-                        </div>
-                        <div class="detail-group-separator"></div>
-                        <div class="detail-group">
-                            <span class="detail-label">Interests</span>
-                            <span class="detail-item">ROS2 &amp; Robotics</span>
-                            <span class="detail-item">Machine Learning</span>
-                            <span class="detail-item">Technical Writing</span>
-                        </div>
-                    </div>
+            <a class="sec-more" href="work.html">All projects</a>
+        </div>
+        <ul class="rows proj-rows">
+            <li class="row proj">
+                <a class="proj-thumb" href="https://github.com/Duks31/AMMR" target="_blank" rel="noopener noreferrer" tabindex="-1" aria-hidden="true"><img src="/assets/img/projects/cika.jpg" alt="" loading="lazy"></a>
+                <div class="proj-body">
+                    <div class="row-top"><h3>Cika: Autonomous Mobile Manipulator</h3><span class="row-date">2026</span></div>
+                    <p class="row-meta">Capstone · Robotics</p>
+                    <p class="proj-desc">A 4WD robot with a 6-DOF arm that finds litter, tells paper from plastic, picks it up and sorts it. It runs ROS2 on a Raspberry Pi, with YOLOv8 on an OAK-D Lite, EKF sensor fusion, SLAM Toolbox, Nav2 and MoveIt2. It took 27+ simulation iterations to reach the first working build. In simulation it sorts all five items with picks within 2 cm; on hardware, navigation succeeded 58.3% of the time, which the write-up traces to wheel slip.</p>
+                    
+                    <p class="proj-tags">ROS2 · Nav2 · SLAM · MoveIt2 · YOLOv8 · ESP32</p>
+                    <p class="proj-links"><a href="https://github.com/Duks31/AMMR" target="_blank" rel="noopener noreferrer">Code &amp; write-up</a> <a href="https://youtu.be/yHWuX5piMto" target="_blank" rel="noopener noreferrer">Demo video</a> <a href="https://ncep.substack.com/p/why-your-next-autonomous-mobile-robot" target="_blank" rel="noopener noreferrer">Why ROS2 for AMRs</a></p>
                 </div>
+            </li>
+            <li class="row proj">
+                <a class="proj-thumb" href="https://github.com/Duks31/gramai" target="_blank" rel="noopener noreferrer" tabindex="-1" aria-hidden="true"><img src="/assets/img/projects/gramai.jpg" alt="" loading="lazy"></a>
+                <div class="proj-body">
+                    <div class="row-top"><h3>GramAI: Offline Python Debugger</h3><span class="row-date">2026</span></div>
+                    <p class="row-meta">Hackathon · LLM</p>
+                    <p class="proj-desc">An offline Python debugger. Paste a traceback, get a plain-English diagnosis and a fix, with no internet. It runs Qwen2.5-3B through llama.cpp on a laptop CPU, with RAG over 48 hand-verified error patterns. 21.6 tokens/sec at 3.4 GB of RAM.</p>
+                    
+                    <p class="proj-tags">llama.cpp · RAG · FAISS · Qwen2.5</p>
+                    <p class="proj-links"><a href="https://github.com/Duks31/gramai" target="_blank" rel="noopener noreferrer">Code</a> <a href="https://devpost.com/software/gram-f6954y" target="_blank" rel="noopener noreferrer">Devpost</a></p>
+                </div>
+            </li>
+            <li class="row proj">
+                <a class="proj-thumb" href="https://github.com/Duks31/fraud-detection-platform" target="_blank" rel="noopener noreferrer" tabindex="-1" aria-hidden="true"><img src="/assets/img/projects/sentinel.jpg" alt="" loading="lazy"></a>
+                <div class="proj-body">
+                    <div class="row-top"><h3>Sentinel: Real-Time Fraud Detection Platform</h3><span class="row-date">2026</span></div>
+                    <p class="row-meta">MLOps</p>
+                    <p class="proj-desc">An end-to-end MLOps platform for fraud detection on nine Docker services: Airflow for daily retraining, Feast and Redis for online features in under 10 ms, MLflow for the model registry, and FastAPI for serving. The next step is raising the baseline model&#x27;s recall.</p>
+                    
+                    <p class="proj-tags">Airflow · Feast · MLflow · FastAPI · Docker</p>
+                    <p class="proj-links"><a href="https://github.com/Duks31/fraud-detection-platform" target="_blank" rel="noopener noreferrer">Code</a> <a href="https://medium.com/@chidubemndukwe/beyond-the-notebook-architecting-a-real-time-mlops-platform-for-fraud-detection-38dbf523aec4" target="_blank" rel="noopener noreferrer">Write-up</a></p>
+                </div>
+            </li>
+            <li class="row proj">
+                <a class="proj-thumb" href="https://github.com/Duks31/path-planner" target="_blank" rel="noopener noreferrer" tabindex="-1" aria-hidden="true"><img src="/assets/img/projects/path-planner.jpg" alt="" loading="lazy"></a>
+                <div class="proj-body">
+                    <div class="row-top"><h3>Path Planning Algorithm Analysis</h3><span class="row-date">2026</span></div>
+                    <p class="row-meta">C++ · Algorithms</p>
+                    <p class="proj-desc">BFS, DFS, A* and a genetic algorithm, benchmarked on a 100×100 grid with moving obstacles in a custom C++ and Raylib visualiser. A* found the optimal path in 770 μs, against 1,667 μs for BFS. The genetic algorithm got stuck, and the analysis shows why.</p>
+                    
+                    <p class="proj-tags">C++ · Raylib · A* · Genetic Algorithms</p>
+                    <p class="proj-links"><a href="https://github.com/Duks31/path-planner" target="_blank" rel="noopener noreferrer">Code</a></p>
+                </div>
+            </li>
+        </ul>
+    </section>
+
+    <section id="experience" class="sec">
+        <div class="sec-head">
+            <div>
+                <h2>Experience</h2>
+                <p class="sec-sub">Industry internships</p>
             </div>
-        </section>
-        <!-- Achievements Section -->
-        <section id="achievements" class="section achievements-section">
-            <div class="container">
-                <div class="section-header">
-                    <h2 class="section-title section-title-kicker">Experience<span class="section-kicker"
-                            aria-hidden="true">0x0C :: Selected signal.</span></h2>
-                </div>
-                <ol class="achievement-timeline" aria-label="Selected achievements">
-                    <li class="achievement-item">
-                        <div class="achievement-year">2025</div>
-                        <div class="achievement-copy">
-                            <h3>Reservoir Performance Intern, SLB</h3>
-                            <p>Seven-month internship in Port-Harcourt covering data acquisition, demand forecasting,
-                                and Power BI reporting.</p>
-                            <p>Maintenance of oil field equipment for Coiled Tubing and High-Pressure pumping services.
-                            </p>
-                        </div>
-                    </li>
-                    <li class="achievement-item">
-                        <div class="achievement-year">2024</div>
-                        <div class="achievement-copy">
-                            <h3>Engineering Intern, Seplat Energy</h3>
-                            <p>System Deployment, Networking, Database Management.</p>
-                        </div>
-                    </li>
-                    <li class="achievement-item">
-                        <div class="achievement-year">2022–2023</div>
-                        <div class="achievement-copy">
-                            <h3>Hamoye AI Internships</h3>
-                            <p>Data analytics and MLOps internships, including containerized model deployment with
-                                Docker and Kubernetes.</p>
-                        </div>
-                    </li>
-                </ol>
+        </div>
+        <ul class="rows">
+            <li class="row">
+                <div class="row-top"><h3>Reservoir Performance Intern (RP-TLM), <span class="row-org">SLB</span></h3><span class="row-date">Mar – Sep 2025</span></div>
+                <p class="row-meta">Port Harcourt, Nigeria · Maintenance of oil-field equipment for coiled tubing and high-pressure pumping services</p>
+                <ul class="row-points">
+                    <li>Performed functional testing of 10+ nitrogen pump systems, contributing to a 30% reduction in equipment downtime and improved operational safety.</li>
+                    <li>Worked with mechanical and electrical technicians on maintenance of industrial machines, helping resolve 90% of malfunctions within service deadlines.</li>
+                    <li>Built a prototype spare-parts demand forecasting model and Power BI dashboard to tackle inventory inefficiencies and support data-driven stocking decisions.</li>
+                </ul>
+            </li>
+            <li class="row">
+                <div class="row-top"><h3>Engineering Intern, IT, <span class="row-org">Seplat Energy</span></h3><span class="row-date">Aug – Sep 2024</span></div>
+                <p class="row-meta">Lagos, Nigeria</p>
+                <ul class="row-points">
+                    <li>Re-imaged and configured workstations, set up IPv4 networking and joined them to the corporate domain; deployed engineering tools and handled infrastructure troubleshooting.</li>
+                </ul>
+            </li>
+            <li class="row">
+                <div class="row-top"><h3>Data Science Intern, <span class="row-org">Hamoye</span></h3><span class="row-date">Sep – Dec 2023</span></div>
+                <p class="row-meta">Remote</p>
+                <ul class="row-points">
+                    <li>Feature engineering and analysis that improved model accuracy by 25%; integrated models into team workflows.</li>
+                </ul>
+            </li>
+            <li class="row">
+                <div class="row-top"><h3>MLOps Intern, <span class="row-org">Hamoye</span></h3><span class="row-date">Jul – Oct 2022</span></div>
+                <p class="row-meta">Remote</p>
+                <ul class="row-points">
+                    <li>Containerised model training and serving with Docker and Kubernetes; automated testing and deployment of data pipelines.</li>
+                </ul>
+            </li>
+        </ul>
+    </section>
+
+    <section id="freelance" class="sec">
+        <div class="sec-head">
+            <div>
+                <h2>Freelance</h2>
+                <p class="sec-sub">Client work, shipped end to end</p>
             </div>
-        </section>
-        <!-- Work Section -->
-        <section id="work" class="section work-section">
-            <div class="container">
-                <div class="section-header">
-                    <h2 class="section-title">Projects <span class="section-kicker" aria-hidden="true">0x10 :: Active
-                            and recently shipped projects.</span></h2>
-                </div>
-                <div id="projects-container">
-                    <article class="project-card" data-category="robotics" data-status="shipped">
-                        <div class="project-header">
-                            <h3 class="project-title"><a href="https://github.com/Duks31/AMMR"
-                                    class="project-title-link" target="_blank" rel="noopener noreferrer">Cika:
-                                    Autonomous Mobile Robot</a></h3>
-                            <span class="project-status status-shipped" title="Project status: shipped">shipped</span>
-                        </div>
-                        <p class="project-description">4WD skid-steer AMR running ROS2 Humble with SLAM Toolbox, Nav2,
-                            and EKF sensor fusion. RPLIDAR + OAK-D Lite for perception, YOLOv8 on-device waste
-                            detection, 6-DOF arm via MoveIt2. Capstone project, compute split across Raspberry Pi and
-                            laptop over a UART-to-ESP32 control bridge.</p>
-                        <div class="project-footer">
-                            <div class="project-tags"><span class="project-tag">ROS2</span><span
-                                    class="project-tag">Nav2</span><span class="project-tag">SLAM</span><span
-                                    class="project-tag">robotics</span></div>
-                            <span class="project-signal">capstone</span>
-                        </div>
-                    </article>
-                    <article class="project-card" data-category="ml" data-status="shipped">
-                        <div class="project-header">
-                            <h3 class="project-title"><a href="https://github.com/Duks31/fraud-detection-platform"
-                                    class="project-title-link" target="_blank" rel="noopener noreferrer">Sentinel:
-                                    Real-Time Fraud Detection Platform</a></h3>
-                            <span class="project-status status-shipped" title="Project status: shipped">shipped</span>
-                        </div>
-                        <p class="project-description">End-to-end MLOps platform for credit card fraud detection.
-                            Nine-container Docker Compose stack: Airflow, MLflow, Feast, FastAPI, PostgreSQL, MinIO,
-                            Redis, Streamlit. Sub-10ms feature serving, daily automated training pipeline.</p>
-                        <div class="project-footer">
-                            <div class="project-tags"><span class="project-tag">MLOps</span><span
-                                    class="project-tag">Docker</span><span class="project-tag">Airflow</span><span
-                                    class="project-tag">FastAPI</span></div>
-                            <span class="project-signal">97.7% acc</span>
-                        </div>
-                    </article>
-                    <article class="project-card" data-category="ml" data-status="shipped">
-                        <div class="project-header">
-                            <h3 class="project-title"><a href="https://github.com/Duks31/path-planner"
-                                    class="project-title-link" target="_blank" rel="noopener noreferrer">Path Planning
-                                    Algorithm Analysis</a></h3>
-                            <span class="project-status status-shipped" title="Project status: shipped">shipped</span>
-                        </div>
-                        <p class="project-description">Comparative study of BFS, DFS, A*, and a Genetic Algorithm on
-                            static and dynamic grid environments. Custom C++ visualization engine built with Raylib,
-                            benchmarked across a 100x100 grid with moving obstacles.</p>
-                        <div class="project-footer">
-                            <div class="project-tags"><span class="project-tag">C++</span><span
-                                    class="project-tag">algorithms</span><span class="project-tag">Raylib</span></div>
-                            <span class="project-signal">A* 770μs</span>
-                        </div>
-                    </article>
-                </div>
-                <div class="view-all-container">
-                    <a href="work.html" class="btn-view-all">
-                        <span>View All Projects</span>
-                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
-                            stroke-width="2">
-                            <line x1="5" y1="12" x2="19" y2="12"></line>
-                            <polyline points="12 5 19 12 12 19"></polyline>
-                        </svg>
-                    </a>
-                </div>
+        </div>
+        <ul class="rows">
+            <li class="row">
+                <div class="row-top"><h3>AI Automation Developer</h3><span class="row-date">2026</span></div>
+                <p class="row-meta">Remote · n8n, Supabase</p>
+                <ul class="row-points">
+                    <li>Built and shipped an invite-link onboarding platform for a media network's freelance journalists: five modules, each with a quiz scored by n8n workflows against a Supabase backend.</li>
+                    <li>Integrated an AI support agent, grounded in the client's knowledge base, that answers questions from users who get stuck without needing staff.</li>
+                </ul>
+            </li>
+            <li class="row">
+                <div class="row-top"><h3>Data Analyst / Scientist</h3><span class="row-date">2023 – 2024</span></div>
+                <p class="row-meta">Remote · Python, SPSS, Excel, Tableau, Power BI</p>
+                <ul class="row-points">
+                    <li>Delivered descriptive, inferential and predictive analyses for clients across several domains.</li>
+                    <li>Built interactive Tableau and Power BI dashboards for real-time performance monitoring, and automated preprocessing pipelines to cut manual effort.</li>
+                </ul>
+            </li>
+        </ul>
+    </section>
+
+    <section id="community" class="sec">
+        <div class="sec-head">
+            <div>
+                <h2>Leadership</h2>
+                <p class="sec-sub">Communities I help run</p>
             </div>
-        </section>
-        <!-- Blogs Section -->
-        <section id="writing" class="section">
-            <div class="container">
-                <div class="section-header">
-                    <h2 class="section-title section-title-kicker">Recent Writing<span class="section-kicker"
-                            aria-hidden="true">0x18 :: Thoughts and notes.</span></h2>
-                </div>
-                <div id="writing-container" class="post-list">
-                    <article class="post-card" data-tags="robotics,deep learning,computer vision">
-                        <h3 class="post-card-title"><a
-                                href="posts/2026-03-26-vision-language-action-vla-models.html">Vision Language Action
-                                (VLA) Models</a></h3>
-                        <p class="post-card-desc">A look at how VLA models bridge perception and physical movement, from
-                            RT-2 to pi0.</p>
-                        <div class="post-card-meta">
-                            <time class="post-card-date" datetime="2026-03-26">2026-03-26</time>
-                            <span class="post-card-sep">·</span>
-                            <span class="post-card-tags">robotics, deep learning, computer vision</span>
-                            <span class="post-card-sep">·</span>
-                            <span class="post-card-readtime">8 min read</span>
-                        </div>
-                    </article>
-                </div>
-                <div class="view-all-container">
-                    <a href="blog.html" class="btn-view-all">
-                        <span>View All Posts</span>
-                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
-                            stroke-width="2">
-                            <line x1="5" y1="12" x2="19" y2="12"></line>
-                            <polyline points="12 5 19 12 12 19"></polyline>
-                        </svg>
-                    </a>
-                    <a href="blog.html#graph-stage" class="btn-view-all btn-view-all-secondary">
-                        <span>Explore as a graph</span>
-                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
-                            stroke-width="2">
-                            <circle cx="6" cy="6" r="2"></circle>
-                            <circle cx="18" cy="6" r="2"></circle>
-                            <circle cx="12" cy="18" r="2"></circle>
-                            <line x1="7.5" y1="7" x2="11" y2="16.5"></line>
-                            <line x1="16.5" y1="7" x2="13" y2="16.5"></line>
-                            <line x1="8" y1="6" x2="16" y2="6"></line>
-                        </svg>
-                    </a>
-                </div>
+        </div>
+        <ul class="rows">
+            <li class="row">
+                <div class="row-top"><h3>Vice President, <span class="row-org">IEEE · Nile University</span></h3><span class="row-date">2025 – present</span></div>
+                <ul class="row-points">
+                    <li>Organised <em>AI and Semiconductors: A New Frontier for Africa in Industry 4.0</em>, with speakers from AMAL Technologies, ChipMango and academia.</li>
+                    <li>Leading <em>Nigeria: A Plethora of Opportunities</em>, featuring the Managing Director of the Rural Electrification Agency and Dr. Sylvester Eferibo.</li>
+                    <li>Mobilised students for IEEEXtreme. Nile University ranked 2nd in Nigeria and placed in the global top 2,000 of 8,000+ teams.</li>
+                </ul>
+            </li>
+            <li class="row">
+                <div class="row-top"><h3>AI Workshop Facilitator, <span class="row-org">GDSC Nile University</span></h3><span class="row-date">Nov 2023</span></div>
+                <ul class="row-points">
+                    <li>Led the AI workshop at Techxcite, the Google Developer Student Club's tech conference: from classical ML to deep learning and generative AI.</li>
+                </ul>
+            </li>
+            <li class="row">
+                <div class="row-top"><h3>President, <span class="row-org">Nile Catholic Student Association</span></h3><span class="row-date">2025 – 2026</span></div>
+            </li>
+            <li class="row">
+                <div class="row-top"><h3>Member, <span class="row-org">TEDxNileUniversity</span></h3></div>
+            </li>
+        </ul>
+    </section>
+
+    <section id="writing" class="sec">
+        <div class="sec-head">
+            <div>
+                <h2>Writing</h2>
+                <p class="sec-sub">From <a href="https://ncep.substack.com" target="_blank" rel="noopener noreferrer">The Nerd Stack</a> and <a href="https://medium.com/@chidubemndukwe" target="_blank" rel="noopener noreferrer">Medium</a></p>
             </div>
-        </section>
-        <!-- GitHub Activity Section -->
-        <section id="github-activity" class="section github-section">
-            <div class="container">
-                <div class="section-header">
-                    <h2 class="section-title section-title-kicker">GitHub Activity<span class="section-kicker"
-                            aria-hidden="true">0x20 :: Public work rhythm.</span></h2>
-                </div>
-                <a class="github-heatmap" href="https://github.com/Duks31" target="_blank" rel="noopener noreferrer"
-                    aria-label="Open Ndukwe Chidubem on GitHub">
-                    <div class="github-heatmap-header">
-                        <div>
-                            <span class="github-label">Duks31</span>
-                            <h3>Contribution heat map</h3>
-                        </div>
-                        <span class="github-open">GitHub →</span>
-                    </div>
-                    <img src="assets/img/github-heatmap.svg" alt="GitHub contribution heat map for Duks31"
-                        loading="lazy" width="800" height="120">
-                </a>
+            <a class="sec-more" href="https://ncep.substack.com/archive" target="_blank" rel="noopener noreferrer">Archive</a>
+        </div>
+        <ul class="rows rows-tight">
+            <li class="row"><div class="row-top"><a class="row-link" href="https://ncep.substack.com/p/why-your-next-autonomous-mobile-robot" target="_blank" rel="noopener noreferrer">Why your next autonomous mobile robot needs ROS2</a><span class="row-date">Jul 2026</span></div></li>
+            <li class="row"><div class="row-top"><a class="row-link" href="https://medium.com/@chidubemndukwe/beyond-the-notebook-architecting-a-real-time-mlops-platform-for-fraud-detection-38dbf523aec4" target="_blank" rel="noopener noreferrer">Beyond the notebook: architecting a real-time MLOps platform for fraud detection</a><span class="row-date">May 2026</span></div></li>
+            <li class="row"><div class="row-top"><a class="row-link" href="https://ncep.substack.com/p/ep12-vision-language-action-vla-models" target="_blank" rel="noopener noreferrer">Vision-Language-Action (VLA) models</a><span class="row-date">Mar 2026</span></div></li>
+            <li class="row"><div class="row-top"><a class="row-link" href="https://ncep.substack.com/p/ep10-the-fti-feature-training-inference" target="_blank" rel="noopener noreferrer">The FTI (Feature, Training, Inference) architecture</a><span class="row-date">Feb 2026</span></div></li>
+            <li class="row"><div class="row-top"><a class="row-link" href="https://ncep.substack.com/p/ep9-monolith-by-tiktok-bytedance" target="_blank" rel="noopener noreferrer">Monolith: TikTok's real-time recommendation system</a><span class="row-date">Feb 2025</span></div></li>
+            <li class="row"><div class="row-top"><a class="row-link" href="https://ncep.substack.com/p/ep7-commaai-solving-self-driving" target="_blank" rel="noopener noreferrer">comma.ai: solving self-driving cars</a><span class="row-date">Dec 2024</span></div></li>
+        </ul>
+    </section>
+
+    <section id="education" class="sec">
+        <div class="sec-head">
+            <div>
+                <h2>Education</h2>
             </div>
-        </section>
+        </div>
+        <ul class="rows">
+            <li class="row">
+                <div class="row-top"><h3>B.Eng. Mechatronics Engineering, <span class="row-org">Nile University of Nigeria</span></h3><span class="row-date">2021 – 2026</span></div>
+                <p class="row-meta">First Class Honours · CGPA 4.83/5.0 · IEEE, GDSC, TEDx</p>
+            </li>
+            <li class="row">
+                <div class="row-top"><h3>Certifications</h3></div>
+                <p class="row-meta">MathWorks: MATLAB, Simulink, Stateflow, Image Processing · Hamoye: Data Engineering · Uplimit: Building AI Products with OpenAI, SQL</p>
+            </li>
+        </ul>
+    </section>
+
     </main>
     <footer class="footer" role="contentinfo">
-        <div class="container">
-            <p>© 2026 Ndukwe Chidubem</p>
-            <p class="footer-feedback">Found a bug or have a sharper take? <a class="js-email"
-                    href="mailto:chidubemjan31%40gmail%2Ecom" data-user="chidubemjan31" data-domain="gmail.com">Email
-                    me</a> or <a href="https://github.com/Duks31/Duks31.github.io" target="_blank"
-                    rel="noopener noreferrer">open a PR</a>.</p>
-        </div>
+        <p>© 2026 Chidubem Ndukwe · <a href="https://github.com/Duks31/Duks31.github.io" target="_blank" rel="noopener noreferrer">Source</a></p>
     </footer>
 </body>
-
 </html>
