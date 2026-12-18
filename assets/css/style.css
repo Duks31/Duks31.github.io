@@ -3523,3 +3523,57 @@ body.home .masthead-tagline a { color: inherit; text-decoration: underline; text
     .dock-icon { width: 1.9rem; height: 1.9rem; }
     body.home .page { padding-top: 2.5rem; }
 }
+
+/* ---------- Mobile refinements ---------- */
+@media (max-width: 680px) {
+    /* Bio: small round photo floats right, text wraps around it. */
+    .bio-photo {
+        float: right;
+        display: block;
+        width: 116px;
+        height: 116px;
+        margin: 0.3rem 0 0.6rem 1rem;
+        shape-outside: circle(50%);
+        shape-margin: 0.6rem;
+    }
+
+    /* Project rows: thumbnail floats right beside the title instead of
+       taking the full width. */
+    .proj { display: block; }
+    .proj::after { content: ''; display: table; clear: both; }
+    .proj-thumb {
+        float: right;
+        width: 112px;
+        aspect-ratio: 4 / 3;
+        margin: 0.25rem 0 0.5rem 0.9rem;
+    }
+    .proj-body { display: block; }
+    .proj .row-top { display: block; }
+    .proj .row-top h3 { display: inline; }
+    .proj .row-date { display: block; margin-top: 0.15rem; }
+}
+
+@media (max-width: 760px) {
+    /* Dock: links scroll inside the pill (faded edge hints at more); the
+       contact icons already appear on the page, so only the theme toggle stays. */
+    .dock {
+        width: calc(100vw - 1.5rem);
+        overflow: hidden;
+        padding: 0.3rem;
+        gap: 0.2rem;
+    }
+    .dock-links {
+        position: relative; /* so link offsetLeft is measured within the strip */
+        flex: 1;
+        min-width: 0;
+        overflow-x: auto;
+        scrollbar-width: none;
+        scroll-behavior: smooth;
+        -webkit-mask-image: linear-gradient(to right, #000 calc(100% - 22px), transparent);
+        mask-image: linear-gradient(to right, #000 calc(100% - 22px), transparent);
+    }
+    .dock-links::-webkit-scrollbar { display: none; }
+    .dock-links a { padding: 0.42rem 0.6rem; font-size: 0.8rem; }
+    .dock-icons .dock-icon:not(#theme-toggle) { display: none; }
+    .dock-sep { margin: 0 0.1rem; }
+}

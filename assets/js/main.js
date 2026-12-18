@@ -440,7 +440,15 @@ document.addEventListener('DOMContentLoaded', () => {
 document.addEventListener('DOMContentLoaded', () => {
     const links = Array.from(document.querySelectorAll('.dock-links a[data-nav]'));
     if (!links.length) return;
-    const setActive = (key) => links.forEach((a) => a.classList.toggle('is-active', a.dataset.nav === key));
+    const strip = document.querySelector('.dock-links');
+    const setActive = (key) => links.forEach((a) => {
+        const on = a.dataset.nav === key;
+        a.classList.toggle('is-active', on);
+        // On narrow screens the link strip scrolls; keep the active link visible.
+        if (on && strip && strip.scrollWidth > strip.clientWidth) {
+            strip.scrollLeft = a.offsetLeft - (strip.clientWidth - a.offsetWidth) / 2;
+        }
+    });
     const page = document.body.dataset.page;
     if (page !== 'home') {
         setActive(page === 'work' ? 'work' : '');
