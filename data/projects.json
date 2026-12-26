@@ -173,6 +173,37 @@
     "year": "2024"
   },
   {
+    "title": "Learned Pick-and-Place: What the Policy Actually Learned",
+    "kicker": "Robot learning · Simulation",
+    "description": "A simulated Franka Panda arm trained with reinforcement learning (SAC + HER) to move a cube to a target from sparse rewards. It plateaued near 40% success, so I tested what it had really learned.",
+    "highlights": [
+      "Splitting the evaluation by goal height showed 88% success where a push was enough and 0% where the cube had to be lifted. The policy never lifted it once in 293 episodes.",
+      "On the simpler push task, hindsight replay (HER) raised average success from 10% to 59% over three seeds.",
+      "The pick-and-place result is from one training seed, and why it never learned to lift is still an open question."
+    ],
+    "tags": [
+      "SAC",
+      "HER",
+      "PyTorch",
+      "Stable-Baselines3",
+      "PyBullet"
+    ],
+    "category": "robotics",
+    "status": "closed",
+    "signal": "0/293 lifts",
+    "url": "https://github.com/Duks31/robust-pick-and-place",
+    "image": "assets/img/projects/pick-place.gif",
+    "links": [
+      {
+        "label": "Code",
+        "url": "https://github.com/Duks31/robust-pick-and-place"
+      }
+    ],
+    "featured": false,
+    "year": "2026",
+    "summary": "A simulated Franka Panda arm trained with SAC + HER that plateaued near 40% success. Splitting the evaluation by goal height showed it only ever pushed the cube and never lifted it."
+  },
+  {
     "title": "Control Drive: Modular Teleop for ROS2",
     "kicker": "Robotics",
     "description": "A differential-drive robot in Ignition Fortress with keyboard, PS4 gamepad and scripted control. Every input source publishes to /cmd_vel, and a single relay feeds the controller.",

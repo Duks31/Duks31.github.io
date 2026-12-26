@@ -20,10 +20,10 @@
     <link rel="me" href="https://www.linkedin.com/in/chidubem-ndukwe-b8778920a/">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link rel="preload" href="/assets/css/style.css?v=e017c3f" as="style">
-    <link rel="stylesheet" href="/assets/css/style.css?v=e017c3f">
+    <link rel="preload" href="/assets/css/style.css?v=e012053" as="style">
+    <link rel="stylesheet" href="/assets/css/style.css?v=e012053">
     <link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap" rel="stylesheet">
-    <script src="/assets/js/main.js?v=e017c3f" defer></script>
+    <script src="/assets/js/main.js?v=e012053" defer></script>
 </head>
 <body class="dark-mode home" data-page="work">
     <nav class="dock" aria-label="Main navigation">
@@ -82,6 +82,17 @@
                     <ul class="row-points"><li>A* found the optimal 199-step path in 770 μs; BFS found the same path in 1,667 μs.</li><li>DFS was fastest at 284 μs, but its path was 2.7× longer. The genetic algorithm got stuck in local optima, and the write-up shows why.</li></ul>
                     <p class="proj-tags">C++ · Raylib · A* · Genetic Algorithms</p>
                     <p class="proj-links"><a href="https://github.com/Duks31/path-planner" target="_blank" rel="noopener noreferrer">Code</a></p>
+                </div>
+            </li>
+            <li class="row proj">
+                <a class="proj-thumb" href="https://github.com/Duks31/robust-pick-and-place" target="_blank" rel="noopener noreferrer" tabindex="-1" aria-hidden="true"><img src="/assets/img/projects/pick-place.gif" alt="" loading="lazy"></a>
+                <div class="proj-body">
+                    <div class="row-top"><h3>Learned Pick-and-Place: What the Policy Actually Learned</h3><span class="row-date">2026</span></div>
+                    <p class="row-meta">Robot learning · Simulation</p>
+                    <p class="proj-desc">A simulated Franka Panda arm trained with reinforcement learning (SAC + HER) to move a cube to a target from sparse rewards. It plateaued near 40% success, so I tested what it had really learned.</p>
+                    <ul class="row-points"><li>Splitting the evaluation by goal height showed 88% success where a push was enough and 0% where the cube had to be lifted. The policy never lifted it once in 293 episodes.</li><li>On the simpler push task, hindsight replay (HER) raised average success from 10% to 59% over three seeds.</li><li>The pick-and-place result is from one training seed, and why it never learned to lift is still an open question.</li></ul>
+                    <p class="proj-tags">SAC · HER · PyTorch · Stable-Baselines3 · PyBullet</p>
+                    <p class="proj-links"><a href="https://github.com/Duks31/robust-pick-and-place" target="_blank" rel="noopener noreferrer">Code</a></p>
                 </div>
             </li>
             <li class="row proj">
